@@ -12,7 +12,7 @@
 				<a href="{base}/">Home</a>
 			</li>
 			<li>
-				<a href="{base}/#products">Products</a>
+				<a href="https://zuohq.com/projects/">Projects</a>
 			</li>
 			<li aria-current={page.url.pathname.startsWith('/sverdle') ? 'page' : undefined}>
 				<a href="{base}/sverdle">Wordle</a>
